@@ -14,3 +14,10 @@ For numeric people, the code brings almost everything you need about the mesh. Y
 gmsh-to-vtk-and-tecplot is really compact. It is only 532 lines of code, thanks to making use of modern Fortran (Fortran 95 with some Fortran 2003 features when necessary).
 
 Updates: The code passes some test cases taken from the 3rd International Workshop on High-Order CFD Methods https://www.grc.nasa.gov/hiocfd/
+
+C31 test case:
+![https://github.com/truongd8593/gmsh-to-vtk-and-tecplot/blob/master/c31.png](https://github.com/truongd8593/gmsh-to-vtk-and-tecplot/blob/master/c31.png)
+Naca 0012 test case:
+![https://github.com/truongd8593/gmsh-to-vtk-and-tecplot/blob/master/naca_ref2.png](https://github.com/truongd8593/gmsh-to-vtk-and-tecplot/blob/master/naca_ref2.png)
+
+
