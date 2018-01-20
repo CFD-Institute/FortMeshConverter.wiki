@@ -12,3 +12,5 @@ The code produces a .vtk file as follows:
 For numeric people, the code brings almost everything you need about the mesh. You can adapt it to integrate with your solver. 
 
 gmsh-to-vtk-and-tecplot is really compact. It is only 532 lines of code, thanks to making use of modern Fortran (Fortran 95 with some Fortran 2003 features when necessary).
+
+Updates: The code passes some test cases taken from the 3rd International Workshop on High-Order CFD Methods https://www.grc.nasa.gov/hiocfd/
