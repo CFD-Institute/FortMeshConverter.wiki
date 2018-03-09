@@ -1,4 +1,4 @@
-Welcome to the gmsh-to-vtk-and-tecplot wiki!
+Welcome to the [gmsh-to-vtk-and-tecplot](https://github.com/truongd8593/gmsh-to-vtk-and-tecplot) wiki!
 
 The code can convert a quadrilateral .msh file of GMSH to a .vtk file (ParaView/Visit can read it).
 
